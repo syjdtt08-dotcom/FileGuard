@@ -15,6 +15,8 @@ python app.py
 
 ## 실행 화면
 ![안전한 데모 실행 화면](screenshots/demo1.png)
+![csv 보고서](screenshots/demo2.png).
+![기준 상태 비교 화면](screenshots/demo3.png).
 
 ## 구현 원리
 - core.py: 파일을 64 KiB 단위로 읽어 SHA-256 계산, 이전 및 최초 스냅샷 비교.
