@@ -32,7 +32,7 @@ python -m unittest discover -s tests -v
 - Python hashlib: https://docs.python.org/3/library/hashlib.html
 - Python tkinter: https://docs.python.org/3/library/tkinter.html
 - Python pathlib: https://docs.python.org/3/library/pathlib.html
-- OpenAI ChatGPT: 프로젝트 설계, 초기 소스코드 및 README 작성에 생성형 AI를 활용하였다. 위 문서는 사용 API의 참고자료이며 외부 프로젝트 코드를 복사하지 않았다.
+- OpenAI ChatGPT: 프로젝트 설계, 초기 소스코드 및 README 작성에 생성형 AI를 활용
 
 ## 라이선스
-MIT License (LICENSE 참조). 제출 전 작성자 및 수업의 AI 사용 규정을 확인한다.
+MIT License
